@@ -9,6 +9,9 @@
 Buyers shop fixed-price products or bid in timed auctions. Sellers run their own shop,
 stock and payouts. Support and admin staff run the marketplace from one back office.
 
+[![Backend CI](https://github.com/Nexus-890/be-project-nexus/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/Nexus-890/be-project-nexus/actions/workflows/ci.yml)
+[![Frontend CI](https://github.com/Nexus-890/fe-project-nexus/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/Nexus-890/fe-project-nexus/actions/workflows/ci.yml)
+
 ![Java](https://img.shields.io/badge/Java-21-E76F00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?logo=springboot&logoColor=white)
 ![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-2025.1-6DB33F?logo=spring&logoColor=white)
@@ -161,6 +164,10 @@ controller calling a repository directly.
 
 Every push and every pull request to `develop` or `main` runs GitHub Actions in both
 repositories, and reviewers see every check on the pull request before they approve.
+
+`develop` and `main` are protected by a branch ruleset in both repositories: changes
+arrive only through a pull request with one approval, the `CI passed` check must be
+green, and force pushes and branch deletion are blocked.
 
 | Check | Backend | Frontend |
 |---|---|---|
